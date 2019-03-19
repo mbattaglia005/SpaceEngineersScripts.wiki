@@ -40,7 +40,7 @@ Example:
 What if you want to include `UpdateType.Update1`, but don't want to remove whatever `UpdteType` that triggered the script to begin with?  You can't do `updateType = UpdateType.Update1` since that would clear out the previous value of `updateType`.  Instead, use OR.
 ```
 // Example:
-updateType = updateType | UpdateType.Update1; // Assuming the argument name used in Main is 'updateType'
+updateType = updateType | UpdateType.Update1; // Assuming the UpdateType name used in Main is 'updateType'
 
 // Or simplified to:
 updateType |= UpdateType.Update1;
